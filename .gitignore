@@ -1,0 +1,56 @@
+# --- Environment Variables & Secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# --- Operating System Files ---
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Node / JavaScript / TypeScript ---
+node_modules/
+jspm_packages/
+.npm
+.eslintcache
+.parcel-cache
+.turbo/
+dist/
+build/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.egg
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# --- Java / Gradle / Maven ---
+*.class
+*.log
+*.war
+*.ear
+*.tar.gz
+.gradle/
+build/
+target/
+
+# --- IDEs and Editors ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
